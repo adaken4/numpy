@@ -1,0 +1,30 @@
+# Ignore virtual environments
+venv/
+env/
+*.env
+numpy-env/
+
+# Ignore Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Ignore Jupyter checkpoints
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Ignore system / editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Ignore log files
+*.log
+
+# Ignore compiled code / build artifacts
+build/
+dist/
+*.egg-info/
